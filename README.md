@@ -1,9 +1,13 @@
 <div align="center">
 <img src="./header-banner.svg" width="100%" alt="Lead Developer" />
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&pause=1500&color=FF3B5C&center=true&vCenter=true&width=560&height=50&duration=4000&repeat=false&lines=C%23+%C2%B7+Python+%C2%B7+Rust+%C2%B7+T-SQL+%C2%B7+1%D0%A1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&pause=1500&color=E11D48&center=true&vCenter=true&width=560&height=50&duration=4000&repeat=false&lines=C%23+%C2%B7+Python+%C2%B7+Rust+%C2%B7+T-SQL+%C2%B7+1%D0%A1" />
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&pause=1500&color=E11D48&center=true&vCenter=true&width=560&height=50&duration=4000&repeat=false&lines=C%23+%C2%B7+Python+%C2%B7+Rust+%C2%B7+T-SQL+%C2%B7+1%D0%A1" alt="C# · Python · Rust · T-SQL · 1С" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cpy%2Crust%2Clinux&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Cpy%2Crust%2Clinux&theme=light" />
+    <img src="https://skillicons.dev/icons?i=cs%2Cpy%2Crust%2Clinux&theme=light" height="48" alt="C#, Python, Rust, Linux" />
+  </picture><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./ai-icon-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./ai-icon-light.svg" />
+    <img src="./ai-icon-light.svg" height="48" alt="AI" />
   </picture>
 <br/>
 <picture>
