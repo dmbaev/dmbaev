@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./header-banner.svg" width="100%" alt="dmbaev — Lead Developer" />
+<img src="./header-banner.svg" width="100%" alt="Lead Developer" />
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&pause=1500&color=FF3B5C&center=true&vCenter=true&width=560&height=50&duration=4000&repeat=false&lines=C%23+%C2%B7+Python+%C2%B7+Rust+%C2%B7+T-SQL+%C2%B7+1%D0%A1" alt="C# · Python · Rust · T-SQL · 1С" />
 <br/>
 <img src="https://github-stats-extended.vercel.app/api?username=dmbaev&include_all_commits=true&show_icons=true&bg_color=0d1117&title_color=ff3b5c&icon_color=3b82f6&text_color=e6edf3&border_color=ff3b5c&border_radius=10" height="195" alt="GitHub Stats" />
