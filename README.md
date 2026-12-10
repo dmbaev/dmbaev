@@ -8,6 +8,4 @@
 <img src="https://streak-stats.demolab.com/?user=dmbaev&background=0d1117&border=6a2cf5&stroke=30363d&ring=ff3b5c&fire=ff3b5c&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff3b5c&sideLabels=3b82f6&dates=8b949e&border_radius=10" height="195" alt="GitHub Streak" />
 <br/>
 <img src="https://komarev.com/ghpvc/?username=dmbaev&label=PROFILE+VIEWS&color=6a2cf5&style=for-the-badge" alt="Profile views" />
-<br/>
-<img src="./footer-banner.svg" width="100%" alt="" />
 </div>
